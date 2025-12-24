@@ -1,2 +1,2 @@
-# student-attendance-system-project
+# attendance-system-project
 simple attendance system generate using python
